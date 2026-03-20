@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Модели ИИ (слишком тяжелые для GitHub)
+*.zip
+
+# Логи и логи сохранения PPO
+logs/
+*.log
+
+# Системные файлы
+.DS_Store
