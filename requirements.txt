@@ -1,0 +1,10 @@
+torch
+torchvision
+ncps
+scrcpy-client
+opencv-python
+numpy
+stable-baselines3
+gymnasium
+adbutils<0.15.0
+av>=13.0.0
